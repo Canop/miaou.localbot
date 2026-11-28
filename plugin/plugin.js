@@ -43,7 +43,7 @@ exports.onNewShoe = function(shoe){
 		db.unactivateHandlerInRoom(arg.handlerId, arg.roomId);
 	})
 	.on('localbot.triggered', function(handlerId){
-		console.log(`localbot ${handlerId} triggered for @${shoe.publicUser.name} in room ${shoe.room.id}`);
+		//console.log(`localbot ${handlerId} triggered for @${shoe.publicUser.name} in room ${shoe.room.id}`);
 		stats.triggered(shoe.publicUser.id, shoe.room.id, handlerId);
 	})
 }

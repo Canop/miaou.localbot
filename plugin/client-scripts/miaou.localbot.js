@@ -1,5 +1,7 @@
 miaou(function(localbot, chat, gui, horn, locals, md, plugins, ws){
 
+	if (!locals.room) return;
+
 	localbot.enabled = true;
 	localbot.autoload = localStorage.getItem("localbot.autoload") == "true";
 

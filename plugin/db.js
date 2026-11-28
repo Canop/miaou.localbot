@@ -32,7 +32,7 @@ exports.editHandler = async function(userId, handler){
 	await db.do(async function(con){
 		await con.execute(
 			"update localbot_handler"+
-			" set name=$2, disabled=$4, event_type=$5, condition=$6, do_body=$7"+
+			" set name=$2, disabled=$3, event_type=$4, condition=$5, do_body=$6"+
 			" where id=$1",
 			[
 				handler.id,
