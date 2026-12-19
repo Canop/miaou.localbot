@@ -1,5 +1,7 @@
 # miaou.localbot
 
+**This plugin is obsolete.** It's no longer installed in Miaou and isn't maintained.
+
 The `!!localbot` command lets miaou users manage kind of userscripts inside miaou without
 having to lower securiy (miaou has CSP preventing unsafe-eval and inline scripts).
 
